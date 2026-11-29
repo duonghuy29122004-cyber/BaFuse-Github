@@ -1,0 +1,13 @@
+{
+  "model": "DenseNet-2M",
+  "checkpoint_model": "DenseNet-2M",
+  "checkpoint": "artifacts/checkpoints/DenseNet-2M/seed_42_best.pt",
+  "checkpoint_sha256": "ee36ef8765b97aa56dffc9a41d644d44dafa3cdc4a15416147e1e7ce25471a44",
+  "scaler": "artifacts/scalers/shared-2M/normalization_parameters.json",
+  "scaler_sha256": "9c3cf1c4af0af5a439640fcfe5d89421dbefc9066c4c11e10a1bae3489f870d4",
+  "training_config_sha256": "511d36e0c3d99753863c3259732807c6419829a9d7b337ebeb6e34d3c5760217",
+  "dataset_identifier": "bafuse-final2-p5-g10-guide-verified-v2",
+  "seed": 42,
+  "best_epoch": 40,
+  "parameter_count": 33121
+}

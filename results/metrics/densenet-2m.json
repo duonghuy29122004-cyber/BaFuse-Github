@@ -1,0 +1,27 @@
+{
+  "train_validation": {
+    "model": "DenseNet-2M",
+    "seed": "42",
+    "parameter_count": "33121",
+    "best_epoch": "40",
+    "checkpoint_path": "checkpoints/DenseNet-2M/seed_42_best.pt",
+    "checkpoint_sha256": "ee36ef8765b97aa56dffc9a41d644d44dafa3cdc4a15416147e1e7ce25471a44",
+    "train_N": "99",
+    "train_N_cells": "9",
+    "train_MAE": "0.9191914568043719",
+    "train_RMSE": "1.1734097669623864",
+    "train_R2": "0.9558312158329831",
+    "validation_N": "40",
+    "validation_N_cells": "3",
+    "validation_MAE": "0.27991542816162107",
+    "validation_RMSE": "0.39223656371909554",
+    "validation_R2": "0.9951205323669836"
+  },
+  "external": {
+    "MAE": 1.0836046579721812,
+    "N": 74,
+    "N_cells": 12,
+    "R2": 0.8897899811401437,
+    "RMSE": 1.383902053736737
+  }
+}

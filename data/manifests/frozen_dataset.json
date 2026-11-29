@@ -1,0 +1,85 @@
+{
+  "accepted_cells_by_partition": {
+    "external_test": 12,
+    "train": 9,
+    "validation": 3
+  },
+  "accepted_cohort_frozen": true,
+  "accepted_observations_by_partition": {
+    "external_test": 74,
+    "train": 99,
+    "validation": 40
+  },
+  "assigned_cells_by_partition": {
+    "external_test": 12,
+    "train": 12,
+    "validation": 4
+  },
+  "created_at_utc": "2026-11-16T18:12:08.165569+00:00",
+  "dataset_artifact_sha256": {
+    "dataset_sha256_manifest.json": "b051d6abe51407432bcfacbe347f0010d2cafb3e7df186cf3b7434159e933bea",
+    "dataset_summary.json": "e4e4a1e003f5bfcb3d8e522f0d84b65d625ff536a14e9647d337439f7bcafea2",
+    "external_test.npz": "c2cd73c6e1dc341116a869bb241e7228af6184c2e163d3845d002af5eb0ea983",
+    "observation_manifest.csv": "9e34fa415f73854bdb2906edd2fa29a4e69502f49f10991fcfb3f5fd180b05c0",
+    "split_integrity.json": "0cef4c64fcb7ed809a09399201adc3c4065356aefda41d25de742ba550da9dcb",
+    "train.npz": "031f62ee39fd99e5e51a545d1cc6c2cb39ca541f8193f78f769da9beacd1565e",
+    "validation.npz": "8e42af275f1d4799e31975cbf3f4e0effa1c4ec4f4455060106ec9dbcfc22742"
+  },
+  "dataset_identifier": "bafuse-final2-p5-g10-guide-verified-v2",
+  "external_evaluation_authorized": true,
+  "external_npz_loaded": false,
+  "external_npz_sha256": "c2cd73c6e1dc341116a869bb241e7228af6184c2e163d3845d002af5eb0ea983",
+  "historical_artifact_sha256": {
+    "final2_v1": {
+      "experiments/final2/v1/README.md": "3d7d5555eae043c5bbee2272a674361dd258506f0127cc2c38638f0ede78b4bf",
+      "experiments/final2/v1/dataset/dataset_sha256_manifest.json": "16ec24e83a1a1e57ea06b3a11691373fd9bf691762a008806333a5bb3bbb75e1",
+      "experiments/final2/v1/dataset/dataset_summary.json": "aa8dd482480936ee485af3bb523f7bf79acac6bc35d3fac0a7cd87783ce7e5ef",
+      "experiments/final2/v1/dataset/external_test.npz": "c9b15269868ca525e79dbe9e03be8bebc598f94238de46b7b4055d89f2602abe",
+      "experiments/final2/v1/dataset/g10_cell2_curve_eligibility.csv": "1a537ba872e7680c741267dace61d2aca0019fbc01133439d30351790e1ac529",
+      "experiments/final2/v1/dataset/g10_cell2_p5_label_extension.csv": "677b42a61db8fd48f35ffc3ae9625b7af8c16d20b00f1c81189e46f905d73beb",
+      "experiments/final2/v1/dataset/g10_cell2_source_sha256.json": "243eb89052ae4fa5b3d6373875fbdc0b343e7038be2c2ee9386700b12a34e030",
+      "experiments/final2/v1/dataset/observation_manifest.csv": "8aed93defbc51ba83d6ca540765a559b1b9b257cf9d3d2a980b21e0c70365844",
+      "experiments/final2/v1/dataset/split_integrity.json": "05a7b5a479a9619dcd79204a74163fc527bc889c26eb31fb9d381e57942cb0e5",
+      "experiments/final2/v1/dataset/train.npz": "031f62ee39fd99e5e51a545d1cc6c2cb39ca541f8193f78f769da9beacd1565e",
+      "experiments/final2/v1/dataset/validation.npz": "8e42af275f1d4799e31975cbf3f4e0effa1c4ec4f4455060106ec9dbcfc22742",
+      "experiments/final2/v1/model_comparison_template.csv": "bbfa1e8db2e380fdd7f53d2db3a86bc9ddd9ccee278b7518e74a2fcd02a2f646",
+      "experiments/final2/v1/model_registry.json": "eb71eb793c1933367bf237ede6d9d068a6dd2eb161133ce32dba9bdef9c0a567",
+      "experiments/final2/v1/training_config.json": "994b16e8d6f25f71a721035cea0c1c4b26e78843cc3640ca919f06ff17a6efdf"
+    },
+    "phase_c2": {
+      "experiments/final2/phase_c2_g10_cell2_charge/__pycache__/run_phase_c2.cpython-310.pyc": "0a745a598fe3bc0d55cb51d7daf1ba71f9c661831cf595f623f509f58278b709",
+      "experiments/final2/phase_c2_g10_cell2_charge/artifact_sha256_manifest.json": "2f4d2ab55d6796c8eb90cfe2035abd84cfd8c574946a60a3db80e69fb3d6bdae",
+      "experiments/final2/phase_c2_g10_cell2_charge/charge_curve_audit.csv": "1bf9d44e433bd3e2f945572ed5114ca80605bb94cb6e2e6232a3f6f61b076d36",
+      "experiments/final2/phase_c2_g10_cell2_charge/charge_degradation_results.csv": "3c23a914038012b9ad54dd2eb2bf147d8a6c9d00a42498599c95603f3907ac92",
+      "experiments/final2/phase_c2_g10_cell2_charge/charge_fit_attempts.csv": "6f6954fc2977134ed1347116872ce7ed5eeb30e0c65122e62799be177f2eac25",
+      "experiments/final2/phase_c2_g10_cell2_charge/charge_fit_manifest.json": "463e91c40f197d6c8257ddebe74b79a221858fc4e5bf97b4e8782933732d43d5",
+      "experiments/final2/phase_c2_g10_cell2_charge/charge_fit_parameters.csv": "b405a6b767e446dc0b7d3f80d379350fc24fcc3817a01abd5043bb1180b5c8dc",
+      "experiments/final2/phase_c2_g10_cell2_charge/charge_fit_quality.json": "2512a23384dd71d90b24d9f851419e28d5e82e41df5a4e285d53bef69e40a45d",
+      "experiments/final2/phase_c2_g10_cell2_charge/charge_fit_results.csv": "4b8209f41961cfc2270b50827a86b3dcc0672e6cde991fb9702b6f5343f11c5e",
+      "experiments/final2/phase_c2_g10_cell2_charge/charge_fitted_curves.npz": "5bae9e6083a8865d5ac11a30dbdf9d61a9b9964e2df14f5142f849e700edba4d",
+      "experiments/final2/phase_c2_g10_cell2_charge/existing_charge_fit_audit.csv": "3f21f18132bbf932974733483a5b696cb341ebaaa7c4f98eb6e7debd49c59f8a",
+      "experiments/final2/phase_c2_g10_cell2_charge/phase_c2_charge_report.md": "fa1ca58b2de6dd9f2e8731f1bdf7def3d476939c33968f691ec1a9e555b49742",
+      "experiments/final2/phase_c2_g10_cell2_charge/run_phase_c2.py": "f76d6bf5c9115546c869ab1b0e617d690d4acee57e8297e8aeed52892b45627d"
+    }
+  },
+  "mapping_candidate_counts": {
+    "ACCEPTED": 213,
+    "REJECTED": 5,
+    "REVIEW": 259
+  },
+  "review_rejected_policy": "REVIEW and REJECTED rows remain in the audit manifest but are excluded from the frozen Accepted training cohort.",
+  "rpt10_soh_reference_percent": 79.59825353062423,
+  "rpt10_zero_current_source_row": {
+    "amphr": 1.625794227851,
+    "amps": 0.0,
+    "line": 2880746,
+    "steptime": 780.918,
+    "testtime": 48011.0283333333,
+    "volts": 3.848020141909
+  },
+  "schema_version": 1,
+  "step4_label_formula": "100 * trapezoidal_integral(abs(Amps), native TestTime) over verified Step 4 RPT / same-cell earliest mapped Step 4 BoL",
+  "train_and_validation_npz_loaded": true,
+  "training_authorized": true,
+  "training_config_sha256": "511d36e0c3d99753863c3259732807c6419829a9d7b337ebeb6e34d3c5760217"
+}

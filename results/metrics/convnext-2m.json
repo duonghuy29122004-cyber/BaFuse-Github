@@ -1,0 +1,27 @@
+{
+  "train_validation": {
+    "model": "ConvNeXt-2M",
+    "seed": "123",
+    "parameter_count": "37505",
+    "best_epoch": "70",
+    "checkpoint_path": "checkpoints/ConvNeXt-2M/seed_123_best.pt",
+    "checkpoint_sha256": "9f1082599ea48b4d61830375b7bb9cd8c384fe1c41115443fa6c78371e4a797e",
+    "train_N": "99",
+    "train_N_cells": "9",
+    "train_MAE": "0.8705334133572049",
+    "train_RMSE": "1.0773044466343844",
+    "train_R2": "0.9627700072279066",
+    "validation_N": "40",
+    "validation_N_cells": "3",
+    "validation_MAE": "0.31691455841064453",
+    "validation_RMSE": "0.41028607320745536",
+    "validation_R2": "0.9946611239095268"
+  },
+  "external": {
+    "MAE": 1.2572698850889463,
+    "N": 74,
+    "N_cells": 12,
+    "R2": 0.8634438053801065,
+    "RMSE": 1.5404603285569063
+  }
+}

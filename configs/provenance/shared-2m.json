@@ -1,0 +1,106 @@
+{
+  "dataset_identifier": "bafuse-final2-p5-g10-guide-verified-v2",
+  "dataset_sha256_manifest_sha256": "b051d6abe51407432bcfacbe347f0010d2cafb3e7df186cf3b7434159e933bea",
+  "dataset_summary_sha256": "e4e4a1e003f5bfcb3d8e522f0d84b65d625ff536a14e9647d337439f7bcafea2",
+  "experiment_identifier": "bafuse-final2-six-models-rpt10-recovered-v2",
+  "external_evaluation_authorized": true,
+  "external_test_policy": "Do not load external_test.npz during training or model selection. Run one external evaluation only after selection is frozen.",
+  "models": [
+    "CNN-3M",
+    "CNN-2M",
+    "TCN-2M",
+    "ResNet-2M",
+    "DenseNet-2M",
+    "ConvNeXt-2M"
+  ],
+  "parameter_counts": {
+    "CNN-2M": 11777,
+    "CNN-3M": 15073,
+    "ConvNeXt-2M": 37505,
+    "DenseNet-2M": 33121,
+    "ResNet-2M": 32929,
+    "TCN-2M": 18465
+  },
+  "primary_comparison_models": [
+    "CNN-3M",
+    "CNN-2M",
+    "TCN-2M",
+    "ResNet-2M",
+    "DenseNet-2M",
+    "ConvNeXt-2M"
+  ],
+  "runtime": {
+    "amp_enabled": true,
+    "cuda_available": true,
+    "cuda_device": {
+      "compute_capability": [
+        7,
+        5
+      ],
+      "name": "NVIDIA GeForce RTX 2080",
+      "total_memory_bytes": 8589606912
+    },
+    "cuda_runtime_version": "12.6",
+    "determinism": {
+      "cublas_workspace_config": ":4096:8",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "seeded_python_numpy_torch": true
+    },
+    "device": "cuda",
+    "known_reproducibility_limitation": "Bitwise equivalence across different GPUs, CUDA drivers, or library builds is not claimed.",
+    "numpy_version": "1.26.4",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.10.11",
+    "pytorch_version": "2.7.1+cu126"
+  },
+  "schema_version": 1,
+  "selection_policy": "For each model, select the seed checkpoint with lowest Validation RMSE; select the best of the six primary models using Validation only.",
+  "split": {
+    "active_cells": {
+      "external_test": 12,
+      "train": 9,
+      "validation": 3
+    },
+    "observed_accepted_counts": {
+      "external_test": 74,
+      "train": 99,
+      "validation": 40
+    },
+    "partition_cell_counts": {
+      "external_test": 12,
+      "train": 12,
+      "validation": 4
+    }
+  },
+  "target": {
+    "definition": "100 * Step 4 discharge integrated abs(Amps) against native TestTime at RPT / same-cell earliest mapped Step 4 BoL",
+    "semantics": "same-time reconstructed capacity retention, not Oxford ground truth",
+    "unit": "SoH percentage points"
+  },
+  "train_only_learned_baselines": [
+    "CNN1D-Step4-Baseline",
+    "Train-Mean"
+  ],
+  "training": {
+    "batch_size": 16,
+    "checkpoint_selection": "lowest Validation RMSE in SoH percentage points",
+    "early_stopping_min_delta": 0.0,
+    "early_stopping_patience": 35,
+    "fresh_initialization": true,
+    "learning_rate": 0.001,
+    "loss": "MSELoss on Train-normalized SoH",
+    "max_epochs": 300,
+    "mixed_precision_enabled": true,
+    "mixed_precision_requested": true,
+    "optimizer": "AdamW",
+    "scaler_fit_scope": "Train observations only",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "weight_decay": 0.0001
+  },
+  "training_authorized": true
+}

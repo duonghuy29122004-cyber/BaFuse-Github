@@ -1,0 +1,293 @@
+{
+  "cell_level_split": true,
+  "split_cell_counts": {
+    "validation": 4,
+    "train": 12,
+    "external_test": 12
+  },
+  "accepted_observation_counts": {
+    "train": 99,
+    "validation": 40,
+    "external_test": 74
+  },
+  "accepted_cell_counts": {
+    "train": 9,
+    "validation": 3,
+    "external_test": 12
+  },
+  "accepted_cell_ids_by_partition": {
+    "train": [
+      "G1-Cell20",
+      "G1-Cell9",
+      "G2-Cell3",
+      "G2-Cell4",
+      "G2-Cell8",
+      "G3-Cell11",
+      "G3-Cell14",
+      "G4-Cell12",
+      "G4-Cell18"
+    ],
+    "validation": [
+      "G1-Cell15",
+      "G3-Cell10",
+      "G4-Cell19"
+    ],
+    "external_test": [
+      "G10-Cell2",
+      "G10-Cell22",
+      "G10-Cell25",
+      "G7-Cell19",
+      "G7-Cell27",
+      "G7-Cell4",
+      "G8-Cell18",
+      "G8-Cell20",
+      "G8-Cell5",
+      "G9-Cell1",
+      "G9-Cell8",
+      "G9-Cell9"
+    ]
+  },
+  "bol_reference_by_accepted_cell": {
+    "G1-Cell20": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_1/Group 1/TPG1 - Cell 20.csv",
+      "segment_reference": "Group_1/Group 1/TPG1 - Cell 20.csv#Step4:segment1:rows23000-30073",
+      "block_sha256": "5950387019870f59a616bb35d78e6bb693926c3fa0a4a144d97321c01b1a9018",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G1-Cell9": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_1/Group 1/TPG1_1_Cell9.csv",
+      "segment_reference": "Group_1/Group 1/TPG1_1_Cell9.csv#Step4:segment1:rows22987-30120",
+      "block_sha256": "08aaece0d015d6f9100e5a40091f7193ca5e18cd616b9c5639173f5fe6132a73",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G2-Cell3": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_2/Group 2/TPG2_1_Cell3.csv",
+      "segment_reference": "Group_2/Group 2/TPG2_1_Cell3.csv#Step4:segment1:rows22604-29660",
+      "block_sha256": "7b1ddf5a625ee901aaa489f9f703a3cc631d26d1d9a003d08cd27b651552cdba",
+      "source_sha256": "69fdf9cebf79bcb0a62228e5ed3dc0626cac60ac0f133518c3c5f26dff5101f0",
+      "source_exists_now": true
+    },
+    "G2-Cell4": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_2/Group 2/TPG2_1_Cell4.csv",
+      "segment_reference": "Group_2/Group 2/TPG2_1_Cell4.csv#Step4:segment1:rows22650-29681",
+      "block_sha256": "532ebe5407d7a9f4577d0b9ea751072fcbcc54f158b6c2346604b914db611e52",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G2-Cell8": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_2/Group 2/TPG2_1_Cell8.csv",
+      "segment_reference": "Group_2/Group 2/TPG2_1_Cell8.csv#Step4:segment1:rows22680-29768",
+      "block_sha256": "bbbd9accb2e5a7aa5f633bcd672ddaeb2ee6c73145baf2d7263e4d59e2100a26",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G3-Cell11": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_3/Group 3/TPG3_1_Cell11.csv",
+      "segment_reference": "Group_3/Group 3/TPG3_1_Cell11.csv#Step4:segment1:rows23259-30407",
+      "block_sha256": "430e104ef134b5e8b1aac8d1c6164666d9634d6a989f47c87e564bcd9954a252",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G3-Cell14": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_3/Group 3/TPG3_1_Cell14.csv",
+      "segment_reference": "Group_3/Group 3/TPG3_1_Cell14.csv#Step4:segment1:rows22485-29579",
+      "block_sha256": "915e6a2ea6dba333faad9d83feb7a98b4102e3851aea7666ba042eeae8bb100f",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G4-Cell12": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_4/Group 4/TPG4_1_Cell12.csv",
+      "segment_reference": "Group_4/Group 4/TPG4_1_Cell12.csv#Step4:segment1:rows22496-29624",
+      "block_sha256": "35d3af4857808653140dbb1b4bb32405a68a6390fd9400e82ad3869f2e883956",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G4-Cell18": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_4/Group 4/TPG4_1_Cell18_1.csv",
+      "segment_reference": "Group_4/Group 4/TPG4_1_Cell18_1.csv#Step4:segment1:rows22450-29603",
+      "block_sha256": "a2450e352a9ba017f55c4ae9969f954ca8d9f70151a68401523c3380bd3fd73a",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G1-Cell15": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_1/Group 1/TPG1_1_Cell15.csv",
+      "segment_reference": "Group_1/Group 1/TPG1_1_Cell15.csv#Step4:segment1:rows22199-29309",
+      "block_sha256": "4a682a818ded86bb527f50e74b11fc0c49f32f5ffd968494efd7a1792f2d37b9",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G3-Cell10": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_3/Group 3/TPG3_1_Cell10.csv",
+      "segment_reference": "Group_3/Group 3/TPG3_1_Cell10.csv#Step4:segment1:rows22351-29469",
+      "block_sha256": "460a5eaa20100a06c7af7746affdb0c4b8f0d59794a4073fc5f38c3d34d5262f",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G4-Cell19": {
+      "source_part": 1,
+      "source_file": "data/raw/oxford/part1/Group_4/Group 4/TPG4_1_Cell19_1.csv",
+      "segment_reference": "Group_4/Group 4/TPG4_1_Cell19_1.csv#Step4:segment1:rows22729-29874",
+      "block_sha256": "54466a90e4945072772908b4a0590cbbe551453625db32c0aef8b58c08890622",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G10-Cell2": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_10/Group 10/TPG10.0-Cell2.csv",
+      "segment_reference": "Group_10/Group 10/TPG10.0-Cell2.csv#Step4:segment1:rows15728-23060",
+      "block_sha256": "8b47bb1fde07247a66c595f9547b0c2d8cda2fb0de0261b054df3c800b9eeb3d",
+      "source_sha256": "51d49e0105000823747584169046b0701baa6f4ed77480198bf50aab964af989",
+      "source_exists_now": true
+    },
+    "G10-Cell22": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_10/Group 10/TPG10.0-Cell22.csv",
+      "segment_reference": "Group_10/Group 10/TPG10.0-Cell22.csv#Step4:segment1:rows15795-23149",
+      "block_sha256": "260af5353652393458ef2e8363032bdc478d23ee661105932f3e0408fe7c8355",
+      "source_sha256": "a2256471f4af55056123e739f028405922db428b7fabad5458219084a1b45f6f",
+      "source_exists_now": true
+    },
+    "G10-Cell25": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_10/Group 10/TPG10.0-Cell25.csv",
+      "segment_reference": "Group_10/Group 10/TPG10.0-Cell25.csv#Step4:segment1:rows15773-23144",
+      "block_sha256": "3e65b2e3b5d10c19b5007a3b2195a6044fbae6addd5bffdcdd4e1a736fc82160",
+      "source_sha256": "885b6aafadb385aba86fa7aafe3304faa314db1a83476e849a17787cf4c92a01",
+      "source_exists_now": true
+    },
+    "G7-Cell19": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_7/Group 7/TPG7.0-Cell19.csv",
+      "segment_reference": "Group_7/Group 7/TPG7.0-Cell19.csv#Step4:segment1:rows14406-21588",
+      "block_sha256": "dc1f988d43fc6b0fc205b4f2eb64e9a2ba41bcc8d7e67a351eae7ba1ff325a14",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G7-Cell27": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_7/Group 7/TPG7.0-Cell27.csv",
+      "segment_reference": "Group_7/Group 7/TPG7.0-Cell27.csv#Step4:segment1:rows14406-21560",
+      "block_sha256": "3ce21b06c459b295962692a5480da1093c7ababb9da5d3a76e6d16850cb52391",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G7-Cell4": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_7/Group 7/TPG7.0-Cell4.csv",
+      "segment_reference": "Group_7/Group 7/TPG7.0-Cell4.csv#Step4:segment1:rows1563-8772",
+      "block_sha256": "45b9caf3e1fe674922833ffa5a7ca5d81eea853a8dbb78d1137cd961400dd6dc",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G8-Cell18": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_8/Group 8/TPG8.0-Cell18.csv",
+      "segment_reference": "Group_8/Group 8/TPG8.0-Cell18.csv#Step4:segment1:rows14406-21640",
+      "block_sha256": "bf515c104905dfb956736eaad98b6105ab7300173576fee0876c14269e6a6752",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G8-Cell20": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_8/Group 8/TPG8.0-Cell20.csv",
+      "segment_reference": "Group_8/Group 8/TPG8.0-Cell20.csv#Step4:segment1:rows14406-21599",
+      "block_sha256": "1445c2ad808b3409ec8702bf5a8ec5691a3deeddd2b415e80837d576e15dbeba",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G8-Cell5": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_8/Group 8/TPG8.0-Cell5.csv",
+      "segment_reference": "Group_8/Group 8/TPG8.0-Cell5.csv#Step4:segment1:rows14406-21644",
+      "block_sha256": "2e65ff8d04d604420ed70b8b88d9fa480b580eed0cc2ff2ada443d6028986d05",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G9-Cell1": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_9/Group 9/TPG9.0-Cell1.csv",
+      "segment_reference": "Group_9/Group 9/TPG9.0-Cell1.csv#Step4:segment1:rows14406-21616",
+      "block_sha256": "118776488f81a77eef30ae32f4856c86917b7fb6a50f2a9d6c6a09e5c748a7ed",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G9-Cell8": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_9/Group 9/TPG9.0-Cell8.csv",
+      "segment_reference": "Group_9/Group 9/TPG9.0-Cell8.csv#Step4:segment1:rows1119-8356",
+      "block_sha256": "c8014a0dac42408843212bafa9f7c9c3dbda7d8a8d53f8f2f6d48c47b6ee71a7",
+      "source_sha256": "",
+      "source_exists_now": true
+    },
+    "G9-Cell9": {
+      "source_part": 3,
+      "source_file": "data/raw/oxford/part3/Group_9/Group 9/TPG9.0-Cell9.csv",
+      "segment_reference": "Group_9/Group 9/TPG9.0-Cell9.csv#Step4:segment1:rows5205-12528",
+      "block_sha256": "f46973c2d7bce8fba2e4f84e3d981ef455457802576d81c865bace2570b57123",
+      "source_sha256": "280f48867d815a287acbd9009541f866df0d8b5deeeef05f10478295e73bbc4f",
+      "source_exists_now": true
+    }
+  },
+  "assigned_cell_ids_by_partition": {
+    "train": [
+      "G1-Cell20",
+      "G1-Cell9",
+      "G2-Cell3",
+      "G2-Cell4",
+      "G2-Cell8",
+      "G3-Cell11",
+      "G3-Cell14",
+      "G4-Cell12",
+      "G4-Cell18",
+      "G5-Cell16",
+      "G5-Cell6",
+      "G6-Cell1"
+    ],
+    "validation": [
+      "G1-Cell15",
+      "G3-Cell10",
+      "G4-Cell19",
+      "G5-Cell5"
+    ],
+    "external_test": [
+      "G10-Cell2",
+      "G10-Cell22",
+      "G10-Cell25",
+      "G7-Cell19",
+      "G7-Cell27",
+      "G7-Cell4",
+      "G8-Cell18",
+      "G8-Cell20",
+      "G8-Cell5",
+      "G9-Cell1",
+      "G9-Cell8",
+      "G9-Cell9"
+    ]
+  },
+  "assigned_cells_without_accepted_p5_observations": {
+    "train": [
+      "G5-Cell16",
+      "G5-Cell6",
+      "G6-Cell1"
+    ],
+    "validation": [
+      "G5-Cell5"
+    ],
+    "external_test": []
+  },
+  "p5_cells_missing_from_final2_split": [],
+  "training_authorized": true
+}

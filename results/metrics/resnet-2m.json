@@ -1,0 +1,27 @@
+{
+  "train_validation": {
+    "model": "ResNet-2M",
+    "seed": "2026",
+    "parameter_count": "32929",
+    "best_epoch": "20",
+    "checkpoint_path": "checkpoints/ResNet-2M/seed_2026_best.pt",
+    "checkpoint_sha256": "c4293377bd47e032f9817ff2005e3ffb1504649497f3d4af580ba7d747b3d07f",
+    "train_N": "99",
+    "train_N_cells": "9",
+    "train_MAE": "0.7943058206577494",
+    "train_RMSE": "1.017286180977245",
+    "train_R2": "0.9668027325706636",
+    "validation_N": "40",
+    "validation_N_cells": "3",
+    "validation_MAE": "0.4037317276000977",
+    "validation_RMSE": "0.5043933288431446",
+    "validation_R2": "0.9919310883847832"
+  },
+  "external": {
+    "MAE": 1.28980760316591,
+    "N": 74,
+    "N_cells": 12,
+    "R2": 0.8533364927772109,
+    "RMSE": 1.596451938660405
+  }
+}

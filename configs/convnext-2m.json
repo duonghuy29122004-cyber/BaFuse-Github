@@ -1,0 +1,13 @@
+{
+  "model": "ConvNeXt-2M",
+  "checkpoint_model": "ConvNeXt-2M",
+  "checkpoint": "artifacts/checkpoints/ConvNeXt-2M/seed_123_best.pt",
+  "checkpoint_sha256": "9f1082599ea48b4d61830375b7bb9cd8c384fe1c41115443fa6c78371e4a797e",
+  "scaler": "artifacts/scalers/shared-2M/normalization_parameters.json",
+  "scaler_sha256": "9c3cf1c4af0af5a439640fcfe5d89421dbefc9066c4c11e10a1bae3489f870d4",
+  "training_config_sha256": "511d36e0c3d99753863c3259732807c6419829a9d7b337ebeb6e34d3c5760217",
+  "dataset_identifier": "bafuse-final2-p5-g10-guide-verified-v2",
+  "seed": 123,
+  "best_epoch": 70,
+  "parameter_count": 37505
+}

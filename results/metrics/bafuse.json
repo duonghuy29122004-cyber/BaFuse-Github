@@ -1,0 +1,48 @@
+{
+  "checkpoint": "experiments/final2/training_6_models/updated_physics_candidate/best.pt",
+  "device": "CUDA / NVIDIA GeForce RTX 2080",
+  "external": {
+    "MAE": 1.0459465851654877,
+    "N": 74,
+    "N_cells": 12,
+    "R2": 0.9070808434805462,
+    "RMSE": 1.2707129177615952
+  },
+  "external_evaluated": true,
+  "normalization_sha256": "bb1595fc04dff9bc86419ab840fcce49eeda20bf469e1c149450707d135833b7",
+  "promoted": false,
+  "promotion_status": "retained as candidate; official runtime still uses historical Physics",
+  "seed_validation_mae_pp": {
+    "42": 0.45392532348632814,
+    "123": 0.369512939453125,
+    "2026": 0.4033975601196289
+  },
+  "selected": {
+    "best_epoch": 9,
+    "best_validation_RMSE_pp": 0.45936376046273497,
+    "checkpoint_path": "best.pt",
+    "checkpoint_sha256": "085dcbe507be32a5b47a2cf0ac3183f7bd351cbd93a5583aab288f03a9b351e0",
+    "duration_seconds": 3.551082599995425,
+    "epochs_completed": 44,
+    "model": "CNN-3M",
+    "parameter_count": 15073,
+    "seed": 123,
+    "train": {
+      "MAE": 0.810721734557489,
+      "N": 99,
+      "N_cells": 9,
+      "R2": 0.9684665825917329,
+      "RMSE": 0.9914652479774226
+    },
+    "validation": {
+      "MAE": 0.369512939453125,
+      "N": 40,
+      "N_cells": 3,
+      "R2": 0.9933074788656445,
+      "RMSE": 0.45936376046273497
+    },
+    "validation_reload_max_abs_delta_pp": 0.0
+  },
+  "selection_frozen": true,
+  "selection_metric": "Validation overall MAE"
+}

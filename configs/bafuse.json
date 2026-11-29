@@ -1,0 +1,13 @@
+{
+  "model": "BaFuse",
+  "checkpoint_model": "CNN-3M",
+  "checkpoint": "artifacts/checkpoints/BaFuse/best.pt",
+  "checkpoint_sha256": "085dcbe507be32a5b47a2cf0ac3183f7bd351cbd93a5583aab288f03a9b351e0",
+  "scaler": "artifacts/scalers/BaFuse/normalization_parameters.json",
+  "scaler_sha256": "bb1595fc04dff9bc86419ab840fcce49eeda20bf469e1c149450707d135833b7",
+  "training_config_sha256": "e1bbdf72d1810c598e4f5e2b84514354f947a3ad88b6e66c5298fcf7746291cd",
+  "dataset_identifier": "bafuse-final2-p5-g10-guide-verified-v2",
+  "seed": 123,
+  "best_epoch": 9,
+  "parameter_count": 15073
+}
